@@ -79,9 +79,9 @@
 <!--START_SECTION:activity-->
 1. ℹ️ Reopened PR [#48](https://github.com/walterwhite-69/Anivexa-API/pull/48) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
 2. ❌ Closed PR [#48](https://github.com/walterwhite-69/Anivexa-API/pull/48) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
-3. 💪 Opened PR [#48](https://github.com/walterwhite-69/Anivexa-API/pull/48) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
-4. 🎉 Merged PR [#47](https://github.com/walterwhite-69/Anivexa-API/pull/47) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
-5. 💪 Opened PR [#47](https://github.com/walterwhite-69/Anivexa-API/pull/47) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
+3. ℹ️ Reopened PR [#48](https://github.com/walterwhite-69/Anivexa-API/pull/48) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
+4. ❌ Closed PR [#48](https://github.com/walterwhite-69/Anivexa-API/pull/48) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
+5. 💪 Opened PR [#48](https://github.com/walterwhite-69/Anivexa-API/pull/48) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
 <!--END_SECTION:activity-->
 
 ## Guestbook
