@@ -77,11 +77,11 @@
 
 ## GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#49](https://github.com/walterwhite-69/Anivexa-API/pull/49) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
-2. 💪 Opened PR [#49](https://github.com/walterwhite-69/Anivexa-API/pull/49) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
-3. 🎉 Merged PR [#48](https://github.com/walterwhite-69/Anivexa-API/pull/48) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
-4. ℹ️ Reopened PR [#48](https://github.com/walterwhite-69/Anivexa-API/pull/48) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
-5. ❌ Closed PR [#48](https://github.com/walterwhite-69/Anivexa-API/pull/48) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
+1. 🚀 Published release [PG Restore v2.0.1](https://github.com/az4if/PG-Restore/releases/tag/v2.0.1) in [az4if/PG-Restore](https://github.com/az4if/PG-Restore)
+2. 🚀 Published release [New UI design and Database Backup Features Added (beta)](https://github.com/az4if/PG-Restore/releases/tag/v2.0.0) in [az4if/PG-Restore](https://github.com/az4if/PG-Restore)
+3. 🎉 Merged PR [#49](https://github.com/walterwhite-69/Anivexa-API/pull/49) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
+4. 💪 Opened PR [#49](https://github.com/walterwhite-69/Anivexa-API/pull/49) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
+5. 🎉 Merged PR [#48](https://github.com/walterwhite-69/Anivexa-API/pull/48) in [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API)
 <!--END_SECTION:activity-->
 
 ## Guestbook
