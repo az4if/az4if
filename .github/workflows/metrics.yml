@@ -108,7 +108,7 @@ jobs:
 
           # --- Last.fm "recently played" plugin ---
           # Requires repo secret LASTFM_API_KEY (see SETUP_GUIDE.md)
-          plugin_music: no
+          plugin_music: yes
           plugin_music_limit: 4
           plugin_music_mode: recent
           plugin_music_provider: lastfm
